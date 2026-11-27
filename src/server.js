@@ -16,9 +16,13 @@ fastify.register(view, {
   root: path.join(__dirname, 'views')
 });
 
+// Setup Dashboard Routes
 setupDashboardRoutes(fastify);
 
-fastify.get('/', async (req, reply) => reply.send("GTA Platform: System Operational. Please visit /panel to access the Command Centre."));
+// High-Conversion Landing Page
+fastify.get('/', async (req, reply) => {
+  return reply.view('index.ejs');
+});
 
 const start = async () => {
   try {
