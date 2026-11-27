@@ -1,0 +1,10 @@
+{
+  "default": {
+    "databaseUrl": "postgresql://neondb_owner:npg_olHv6nAt0FjM@ep-summer-scene-are3qntg-pooler.c-4.us-west-2.aws.neon.tech/neondb?sslmode",
+    "options": {
+      "ssl": {
+        "rejectUnauthorized": false
+      }
+    }
+  }
+}

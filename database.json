@@ -1,0 +1,11 @@
+{
+  "default": {
+    "driver": "pg",
+    "host": "YOUR_NEON_HOST",
+    "database": "YOUR_DB_NAME",
+    "user": "YOUR_USER",
+    "password": "YOUR_PASSWORD",
+    "port": 5432,
+    "ssl": true
+  }
+}

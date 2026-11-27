@@ -1,0 +1,17 @@
+{
+  "name": "aivalue8-trade",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "migrate": "node-pg-migrate up",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@fastify/helmet": "^11.1.1",
+    "dotenv": "^16.4.5",
+    "fastify": "^5.12.8",
+    "node-pg-migrate": "^9.0.0",
+    "pg": "^8.11.5"
+  }
+}
