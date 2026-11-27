@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "node src/server.js",
-    "migrate": "node-pg-migrate up",
+    "migrate": "node-pg-migrate up --reject-unauthorized=false",
     "test": "vitest",
     "start": "node src/server.js",
     "postinstall": "npm run migrate"
@@ -20,6 +20,7 @@
     "otplib": "^13.6.0",
     "pg": "^8.11.5",
     "pg-boss": "^12.40.0",
-    "qrcode": "^1.5.4"
+    "qrcode": "^1.5.4",
+    "razorpay": "^2.9.8"
   }
 }
