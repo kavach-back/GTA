@@ -18,9 +18,15 @@ fastify.register(view, {
 
 setupDashboardRoutes(fastify);
 
-fastify.get('/', async (req, reply) => reply.send("GTA Platform Operational. Visit /panel"));
+fastify.get('/', async (req, reply) => reply.send("GTA Platform: System Operational. Please visit /panel to access the Command Centre."));
 
 const start = async () => {
-  await fastify.listen({ port: process.env.PORT || 3000, host: '0.0.0.0' });
+  try {
+    await fastify.listen({ port: process.env.PORT || 3000, host: '0.0.0.0' });
+    console.log('GTA Platform Server Running!');
+  } catch (err) {
+    fastify.log.error(err);
+    process.exit(1);
+  }
 };
 start();
